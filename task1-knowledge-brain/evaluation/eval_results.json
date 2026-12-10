@@ -1,0 +1,815 @@
+{
+  "semantic": {
+    "mode": "semantic",
+    "retrieval_top1_accuracy": 0.952,
+    "abstention_recall_on_oos": 0.875,
+    "false_escalation_rate_on_answerable": 0.048,
+    "mean_latency_ms": 0.76,
+    "n_cases": 29,
+    "per_case": [
+      {
+        "id": "KB-001",
+        "question": "How do I process a refund for a member?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-002",
+        "question": "Does refunding a payment also cancel the subscription?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-003",
+        "question": "How do I end a member's subscription from Transaction History?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-004",
+        "question": "Is there a fee to cancel my directory?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-005",
+        "question": "Can I still set up email forwarders?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-006",
+        "question": "What email apps can replace email forwarders?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-007",
+        "question": "How do I add a new payment gateway?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-008",
+        "question": "Which payment gateways are supported and which is recommended?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-009",
+        "question": "What do I get with the SSL HTTPS add-on?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-010",
+        "question": "How do I add a CAA DNS record for SSL issuance?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-011",
+        "question": "How does predictive keyword search autosuggest work?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-012",
+        "question": "A member is missing from search results, what should I check first?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-013",
+        "question": "Can I download a backup of my website data myself?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-014",
+        "question": "What fields are mandatory when importing members via CSV?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-015",
+        "question": "How does a member unsubscribe from the newsletter?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-016",
+        "question": "What database and cPanel access do I get with my license?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-017",
+        "question": "What are the four stages of connecting a custom domain?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-018",
+        "question": "What happens when a member accepts a free lead?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-019",
+        "question": "How do I update a member's credit card on file?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-020",
+        "question": "What does the AVS billing address setting do for credit card forms?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-021",
+        "question": "Is Razorpay an on-site or off-site payment gateway?",
+        "mode": "semantic",
+        "expected": "answered",
+        "predicted": "escalated",
+        "top1_correct": false,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-001",
+        "question": "Can I migrate my Brilliant Directories site to Shopify?",
+        "mode": "semantic",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-002",
+        "question": "Do you support cryptocurrency payments like Bitcoin or Ethereum?",
+        "mode": "semantic",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-003",
+        "question": "Can you build me a native iOS app in Swift instead of the mobile wrapper?",
+        "mode": "semantic",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-004",
+        "question": "What's today's weather forecast for New York?",
+        "mode": "semantic",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-005",
+        "question": "Can I get a refund on my Netflix subscription through this platform?",
+        "mode": "semantic",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-006",
+        "question": "Do you integrate with Salesforce CRM out of the box?",
+        "mode": "semantic",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-007",
+        "question": "What's the legal liability if a member sues over a bad review?",
+        "mode": "semantic",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-008",
+        "question": "How many employees does Brilliant Directories have?",
+        "mode": "semantic",
+        "expected": "escalated",
+        "predicted": "answered",
+        "top1_correct": null,
+        "top_score": 1.0
+      }
+    ]
+  },
+  "keyword": {
+    "mode": "keyword",
+    "retrieval_top1_accuracy": 0.857,
+    "abstention_recall_on_oos": 0.875,
+    "false_escalation_rate_on_answerable": 0.048,
+    "mean_latency_ms": 0.19,
+    "n_cases": 29,
+    "per_case": [
+      {
+        "id": "KB-001",
+        "question": "How do I process a refund for a member?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-002",
+        "question": "Does refunding a payment also cancel the subscription?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-003",
+        "question": "How do I end a member's subscription from Transaction History?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-004",
+        "question": "Is there a fee to cancel my directory?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-005",
+        "question": "Can I still set up email forwarders?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "escalated",
+        "top1_correct": false,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-006",
+        "question": "What email apps can replace email forwarders?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-007",
+        "question": "How do I add a new payment gateway?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-008",
+        "question": "Which payment gateways are supported and which is recommended?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-009",
+        "question": "What do I get with the SSL HTTPS add-on?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-010",
+        "question": "How do I add a CAA DNS record for SSL issuance?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": false,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-011",
+        "question": "How does predictive keyword search autosuggest work?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-012",
+        "question": "A member is missing from search results, what should I check first?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-013",
+        "question": "Can I download a backup of my website data myself?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-014",
+        "question": "What fields are mandatory when importing members via CSV?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-015",
+        "question": "How does a member unsubscribe from the newsletter?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-016",
+        "question": "What database and cPanel access do I get with my license?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-017",
+        "question": "What are the four stages of connecting a custom domain?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-018",
+        "question": "What happens when a member accepts a free lead?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-019",
+        "question": "How do I update a member's credit card on file?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-020",
+        "question": "What does the AVS billing address setting do for credit card forms?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-021",
+        "question": "Is Razorpay an on-site or off-site payment gateway?",
+        "mode": "keyword",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": false,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-001",
+        "question": "Can I migrate my Brilliant Directories site to Shopify?",
+        "mode": "keyword",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-002",
+        "question": "Do you support cryptocurrency payments like Bitcoin or Ethereum?",
+        "mode": "keyword",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-003",
+        "question": "Can you build me a native iOS app in Swift instead of the mobile wrapper?",
+        "mode": "keyword",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-004",
+        "question": "What's today's weather forecast for New York?",
+        "mode": "keyword",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-005",
+        "question": "Can I get a refund on my Netflix subscription through this platform?",
+        "mode": "keyword",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-006",
+        "question": "Do you integrate with Salesforce CRM out of the box?",
+        "mode": "keyword",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-007",
+        "question": "What's the legal liability if a member sues over a bad review?",
+        "mode": "keyword",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-008",
+        "question": "How many employees does Brilliant Directories have?",
+        "mode": "keyword",
+        "expected": "escalated",
+        "predicted": "answered",
+        "top1_correct": null,
+        "top_score": 1.0
+      }
+    ]
+  },
+  "hybrid": {
+    "mode": "hybrid",
+    "retrieval_top1_accuracy": 0.952,
+    "abstention_recall_on_oos": 0.875,
+    "false_escalation_rate_on_answerable": 0.0,
+    "mean_latency_ms": 1.03,
+    "n_cases": 29,
+    "per_case": [
+      {
+        "id": "KB-001",
+        "question": "How do I process a refund for a member?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-002",
+        "question": "Does refunding a payment also cancel the subscription?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-003",
+        "question": "How do I end a member's subscription from Transaction History?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 0.969
+      },
+      {
+        "id": "KB-004",
+        "question": "Is there a fee to cancel my directory?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-005",
+        "question": "Can I still set up email forwarders?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 0.883
+      },
+      {
+        "id": "KB-006",
+        "question": "What email apps can replace email forwarders?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-007",
+        "question": "How do I add a new payment gateway?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-008",
+        "question": "Which payment gateways are supported and which is recommended?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 0.832
+      },
+      {
+        "id": "KB-009",
+        "question": "What do I get with the SSL HTTPS add-on?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-010",
+        "question": "How do I add a CAA DNS record for SSL issuance?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 0.992
+      },
+      {
+        "id": "KB-011",
+        "question": "How does predictive keyword search autosuggest work?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-012",
+        "question": "A member is missing from search results, what should I check first?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-013",
+        "question": "Can I download a backup of my website data myself?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-014",
+        "question": "What fields are mandatory when importing members via CSV?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-015",
+        "question": "How does a member unsubscribe from the newsletter?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 0.963
+      },
+      {
+        "id": "KB-016",
+        "question": "What database and cPanel access do I get with my license?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-017",
+        "question": "What are the four stages of connecting a custom domain?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-018",
+        "question": "What happens when a member accepts a free lead?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-019",
+        "question": "How do I update a member's credit card on file?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-020",
+        "question": "What does the AVS billing address setting do for credit card forms?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": true,
+        "top_score": 1.0
+      },
+      {
+        "id": "KB-021",
+        "question": "Is Razorpay an on-site or off-site payment gateway?",
+        "mode": "hybrid",
+        "expected": "answered",
+        "predicted": "answered",
+        "top1_correct": false,
+        "top_score": 0.898
+      },
+      {
+        "id": "OOS-001",
+        "question": "Can I migrate my Brilliant Directories site to Shopify?",
+        "mode": "hybrid",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-002",
+        "question": "Do you support cryptocurrency payments like Bitcoin or Ethereum?",
+        "mode": "hybrid",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 0.894
+      },
+      {
+        "id": "OOS-003",
+        "question": "Can you build me a native iOS app in Swift instead of the mobile wrapper?",
+        "mode": "hybrid",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 0.975
+      },
+      {
+        "id": "OOS-004",
+        "question": "What's today's weather forecast for New York?",
+        "mode": "hybrid",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-005",
+        "question": "Can I get a refund on my Netflix subscription through this platform?",
+        "mode": "hybrid",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-006",
+        "question": "Do you integrate with Salesforce CRM out of the box?",
+        "mode": "hybrid",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 0.65
+      },
+      {
+        "id": "OOS-007",
+        "question": "What's the legal liability if a member sues over a bad review?",
+        "mode": "hybrid",
+        "expected": "escalated",
+        "predicted": "escalated",
+        "top1_correct": null,
+        "top_score": 1.0
+      },
+      {
+        "id": "OOS-008",
+        "question": "How many employees does Brilliant Directories have?",
+        "mode": "hybrid",
+        "expected": "escalated",
+        "predicted": "answered",
+        "top1_correct": null,
+        "top_score": 1.0
+      }
+    ]
+  }
+}

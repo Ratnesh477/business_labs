@@ -1,0 +1,281 @@
+[
+  {
+    "article_id": "5000674165",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work",
+    "title": "How Refunds Work",
+    "category": "Payments",
+    "folder": "Billing & Invoicing",
+    "last_modified": "2026-10-01",
+    "body_sections": [
+      {"heading": "Overview", "text": "The billing module lets the site admin issue refunds for transactions completed through the site."},
+      {"heading": "Disclaimer", "text": "Brilliant Directories doesn't document the payment merchants it supports. Check with your payment merchant about these limits: some gateways don't allow refunds; some gateways, such as Authorize.net, require a waiting period of at least 24 hours before a refund can be issued; some gateways don't allow refunds from third-party sites like the admin area; refunds are only possible while the gateway's refund window is open (PayPal allows refunds within 6 months of the transaction); if the site changed payment gateways after transactions were processed, refunds for the earlier gateway's transactions must be made directly in that gateway's account, not in the site admin."},
+      {"heading": "How to Process a Refund", "text": "1. In the admin, go to My Members, then Search Members. 2. Search for the member. 3. Click Actions, then Payment History. 4. In the Transactions tab, click Actions, then Refund Payment. 5. Confirm by clicking Yes, Continue. 6. A Refund Successful pop-up confirms the refund. 7. The invoice moves to the Refunded tab."},
+      {"heading": "Existing Subscriptions", "text": "Refunding a payment does not cancel the active subscription. Recurring members keep being billed until the subscription is canceled manually. See the related article on how to cancel paid subscriptions."},
+      {"heading": "Support", "text": "Email support@brilliantdirectories.com or open a ticket from the account dashboard."}
+    ],
+    "images": [
+      {"ref": "img-1", "caption": "Member's Actions menu with the Payment History option."},
+      {"ref": "img-2", "caption": "Transactions tab with the Actions menu open to Refund Payment."},
+      {"ref": "img-3", "caption": "Confirmation prompt with the Yes, Continue button."},
+      {"ref": "img-4", "caption": "Refund Successful pop-up."},
+      {"ref": "img-5", "caption": "Refunded tab containing the refunded invoice."}
+    ]
+  },
+  {
+    "article_id": "5000567728",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+    "title": "How Do I Cancel Payment Subscriptions / Orders",
+    "category": "Payments",
+    "folder": "Billing & Invoicing",
+    "last_modified": "2026-09-14",
+    "body_sections": [
+      {"heading": "Introduction", "text": "Admins can end a member's subscription from three places in the admin area. Doing so stops future payments and cancels unpaid invoices. Each method asks for confirmation and offers an optional field to record the reason. Important: ending a subscription does not deactivate the member's account; to remove a member from the front end, an admin must manually change the member's status."},
+      {"heading": "Section 1: Transaction History", "text": "1. Go to Finance, Transaction History and search by member name or ID. 2. Open the relevant invoice tab: Payments Received, Upcoming Payments, Past Due, Refunded, or Stopped. 3. Hover over Actions on the invoice row and click End Subscription (appears only for invoices tied to an active subscription). 4. In the Confirm End Subscription window, optionally enter a reason, then click Yes, continue or No, cancel."},
+      {"heading": "Section 2: Member's Payment History, Subscriptions Tab", "text": "1. Go to My Members, Search Members, hover over Actions for the member, and click Payment History. 2. Open the Subscriptions tab, hover over Actions on the subscription row, and click End Subscription. 3. In the Cancel Subscription window, optionally enter a reason, then confirm or cancel. Afterward, the row shows Ended, and any reason appears in the History column."},
+      {"heading": "Section 3: Member's Payment History, Transactions Tab", "text": "Ending a subscription here also cancels any unpaid invoice, including one the system created ahead of the next due date (13 days before it). To refund instead, use Refund Payment from the Actions menu on a paid invoice."},
+      {"heading": "Recording a Reason for Cancelling", "text": "The reason is optional. The field accepts up to 1,000 characters of plain text; emoji are not supported. Saved reasons appear in the History column of Search Subscriptions and the member's Subscriptions tab, and in the activity notification. If the reason fails to save, the window shows 'Cancelled, but the reason was NOT saved' -- the subscription still ends."}
+    ],
+    "images": [
+      {"ref": "img-1", "caption": "Transaction History search field and the five invoice tabs, numbered."},
+      {"ref": "img-2", "caption": "Actions menu on a Transaction History invoice, with End Subscription highlighted."},
+      {"ref": "img-3", "caption": "Confirm End Subscription window showing the optional Reason box."},
+      {"ref": "img-4", "caption": "Search Members Actions menu, with Payment History highlighted."}
+    ]
+  },
+  {
+    "article_id": "5000682637",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682637-is-there-a-cancellation-fee-to-close-my-online-directory-",
+    "title": "Is There A Cancellation Fee To Close My Online Directory?",
+    "category": "Payments",
+    "folder": "Common Questions & Troubleshooting",
+    "last_modified": "2026-08-20",
+    "body_sections": [
+      {"heading": "Answer", "text": "No, you can cancel anytime free of charge. We ask that timely notice is given before cancelling your account so our team can help close the directory properly."},
+      {"heading": "Additional assistance", "text": "Users can email support or create a ticket from their account dashboard."}
+    ],
+    "images": []
+  },
+  {
+    "article_id": "5000558373",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+    "title": "Email Forwarders",
+    "category": "Emails",
+    "folder": "Email Accounts & Setup",
+    "last_modified": "2026-07-02",
+    "body_sections": [
+      {"heading": "Email Forwarders Not Supported", "text": "Email Forwarders were removed from the cPanel implementation as of June 2024. Reasons: forwarded mail sometimes isn't delivered correctly based on sender/receiver domain settings; SendGrid blocks some mail to cPanel-hosted accounts so site admins miss notifications; and forwarding spam harms domain and server reputation. Existing forwarders remain active, but new ones can't be added or edited. To remove an existing forwarder, submit a support ticket."},
+      {"heading": "Recommendations to Replace Email Forwarders", "text": "Use an email app that can send and receive from multiple accounts in one place: Gmail (a paid Google Workspace account can connect to third-party email accounts; requires pointing the MX record to Google Workspace), Thunderbird (free desktop app from Mozilla for Windows/macOS/Linux), Apple Mail (free client on Apple devices), or Microsoft Outlook / Windows Mail (free on Windows 10+)."}
+    ],
+    "images": []
+  },
+  {
+    "article_id": "5000673830",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway",
+    "title": "Finance - Payment Settings - Setting Up A Payment Gateway",
+    "category": "Payments",
+    "folder": "Payment Gateways",
+    "last_modified": "2026-11-05",
+    "body_sections": [
+      {"heading": "Intro", "text": "Explains how to connect a payment gateway: Stripe, PayPal Standard, 2Checkout, PayPal Payments Pro, and Authorize.net are named as examples."},
+      {"heading": "1. Set Up An Account", "text": "If the website lacks an account with a supported gateway, the owner should create one. A linked help article lists all supported gateways."},
+      {"heading": "2. Add New Payment Gateway", "text": "Go to Finance, Payment Settings, where the available gateways are listed. Use the Add New Payment Gateway dropdown to select a gateway after creating an account with it if needed. Stripe and PayPal are the most common choices."},
+      {"heading": "3. Account Credentials", "text": "Each gateway requires different credentials. The gateway uses the website currency set under Settings, General Settings, Localization. Stripe fields have extra validation: each key must be 25 to 255 characters and cannot contain dots. The Secret or Restricted Key field accepts either a Secret Key (starting with sk_) or a Restricted Key (starting with rk_)."},
+      {"heading": "4. Verify Active Status", "text": "Run a test transaction by signing up as a new member on the front end of the site."},
+      {"heading": "Updating a Payment Gateway", "text": "Adding a second gateway triggers a notice: making the new one active won't move existing subscriptions; the other gateways must be deleted for migration to happen. When moving between on-site gateways (Authorize.net, PayPal Website Payments Pro, or PayPal PayFlow Pro), the system keeps members' billing info on file. That carry-over does not apply to other transitions (moving from off-site gateways, from Stripe, or to Stripe) -- almost all transitions show 'No' for whether billing info transfers; the only 'Yes' is between on-site gateways."},
+      {"heading": "Deleting a Payment Gateway", "text": "Create and activate the new gateway first. Attempting to delete the active gateway produces an error message. Only non-active gateways can be deleted."}
+    ],
+    "images": [
+      {"ref": "img-1", "caption": "Payment Settings page with the Add New Payment Gateway dropdown."},
+      {"ref": "img-2", "caption": "Gateway credentials form."},
+      {"ref": "img-3", "caption": "Secret or Restricted Key field for Stripe."}
+    ]
+  },
+  {
+    "article_id": "12000006843",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000006843-supported-payment-gateways",
+    "title": "Supported Payment Gateways",
+    "category": "Payments",
+    "folder": "Payment Gateways",
+    "last_modified": "2026-10-28",
+    "body_sections": [
+      {"heading": "Introduction", "text": "Lists the payment gateways and currencies the software supports. Money received goes directly into the connected gateway account. Members can be charged in the country's home currency, but only if the gateway serves that country and supports that currency."},
+      {"heading": "Gateway List", "text": "Stripe, Authorize.net, eWay, PayPal Express/Standard, PayPal Payflow/Payments Pro, PayPal Website Payments Pro, PayFast, Verifone, and Razorpay."},
+      {"heading": "Stripe (Recommended)", "text": "On-site, so members don't leave the site to pay. No monthly fee, only a standard per-transaction fee. Refunds within 365 days. Supports USD, AUD, CAD, EUR, GBP, and 100+ other currencies. Recommended for: low cost, modern security, broad reach (100+ currencies, 25+ countries), tokenization, quick setup, and a seamless member experience."},
+      {"heading": "Other Supported Gateways", "text": "Authorize.net: on-site, monthly + per-transaction fees, refunds within 120 days. eWay: on-site, monthly fee depends on registration country, no refund time limit. PayPal Express/Standard: off-site, no monthly fee, refunds within 180 days. PayPal Payflow/Payments Pro: on-site, monthly + per-transaction fees, refunds within 180 days. PayFast: off-site, South African Rand only, no refund time limit. Verifone: off-site, fees start at 3.5% + $0.35/transaction, refunds within 120 days, supported in 234 countries. Razorpay: off-site, domestic India ~2%, international ~3.5%, instant or within 120 days refunds, 100+ currencies."},
+      {"heading": "Pro Tip: SSL Certificate", "text": "All payment pages are secured with SSL. By default, payments use the generic domain securemypayment.com. Installing an SSL certificate on the site's own domain lets payment pages use that domain, which tends to build more member trust."}
+    ],
+    "images": []
+  },
+  {
+    "article_id": "5000665570",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000665570-ssl-https-faq",
+    "title": "SSL / HTTPS FAQ",
+    "category": "Settings",
+    "folder": "Domains & SSL",
+    "last_modified": "2026-09-30",
+    "body_sections": [
+      {"heading": "Why secure a site with SSL/HTTPS", "text": "Payment pages can use the site's own domain instead of the default payment-processing domain; members and visitors may feel more confident; search engines may rank the site higher; non-billing information gets better protection (billing info is already encrypted by default); the admin area is automatically secured with HTTPS."},
+      {"heading": "What you get with the SSL/HTTPS Add-On", "text": "One-click certificate configuration and installation; HTTPS across the whole site including Member Dashboard and Admin area; automatic SSL installation after a domain name change if the add-on is enabled; billing pages set up to use the site's own domain instead of SecureMyPayment.com; server files updated to redirect old HTTP pages to HTTPS."},
+      {"heading": "FAQ", "text": "Can I use a certificate I already bought? Yes -- install it through cPanel then submit a support ticket asking them to route traffic to HTTPS, no charge. Can HTTPS work without the add-on? Yes, three ways: a third-party certificate (install, renew, then file a ticket, no charge), Cloudflare (once the domain uses Cloudflare's name servers), or the SSL Security Add-On with automatic renewal. If the domain has CAA records, one must allow sectigo.com; add a CAA record with Name @ Flag 0 Tag issue Value sectigo.com, and the certificate is issued during the next nightly check. You can pay with Brilliant Directories Credits for this service."}
+    ],
+    "images": []
+  },
+  {
+    "article_id": "5000657865",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+    "title": "Predictive Keyword Search",
+    "category": "Design",
+    "folder": "Search Settings",
+    "last_modified": "2026-11-20",
+    "body_sections": [
+      {"heading": "Overview", "text": "The Predictive Keyword Search add-on shows suggested members, categories, and posts as visitors type into a search field. Each search field gets its suggestions from an 'autosuggest rule,' managed on the Autosuggest Settings page. Included with the VIP Add-Ons Club, or purchasable individually."},
+      {"heading": "Opening Autosuggest Settings", "text": "Go to Developer Hub in the admin menu. On the Autosuggest Settings card, click Manage Autosuggest."},
+      {"heading": "The Autosuggest Rules Table", "text": "Each website starts with default rules for its main search fields (member_search, coupons_search). Page controls: New Autosuggest Rule, Restore Default, and a Search box with a Date updated filter. Table columns: ID, Rule variable, Used as (Class or ID), Post types, and Updated. The global_search rule appears only when the Global Website Search add-on is active."},
+      {"heading": "Creating a Rule", "text": "1. Click New Autosuggest Rule. 2. Enter a Rule variable and choose Class or ID. 3. Adjust Suggest after and Maximum if needed. 4. Turn on the desired post types and fine-tune their settings. 5. Click Save. Saving happens without a page reload."},
+      {"heading": "Rule Settings", "text": "Rule variable links the rule to a search field -- Class is recommended since one class can be used on many fields, while an ID works on only one field per page. Suggest after: letters typed before suggestions appear, 1 to 5 (default 2). Maximum: total lines in the suggestion list, 1 to 20 (default 3), headings count toward this total."},
+      {"heading": "Finding a Search Field's Rule Variable", "text": "Right-click the search field, choose Inspect, and read its class or ID."},
+      {"heading": "Deleting / Restoring Rules", "text": "Delete Rule removes a rule and fields using it stop showing suggestions (cannot be undone). Restore Default resets all rules to defaults and deletes any admin-added rules."}
+    ],
+    "images": [
+      {"ref": "img-1", "caption": "Developer Hub page with the Autosuggest Settings card's Manage Autosuggest button highlighted."},
+      {"ref": "img-2", "caption": "Autosuggest Settings page listing rules, with New Autosuggest Rule and Restore Default buttons and the table headings."},
+      {"ref": "img-3", "caption": "Edit Autosuggest Rule panel with Rule variable, Suggest after, Maximum, and Post Types settings numbered."}
+    ]
+  },
+  {
+    "article_id": "5000660016",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+    "title": "Troubleshooting: Member Search Result Issues Overview",
+    "category": "Design",
+    "folder": "Search Settings",
+    "last_modified": "2026-11-18",
+    "body_sections": [
+      {"heading": "Introduction", "text": "Before investigating why a member is missing from search results, check whether the member is active on the site and whether their membership plan is searchable."},
+      {"heading": "Require Complete Profiles", "text": "When this setting is enabled, some members are hidden from search results until their profile is complete."},
+      {"heading": "Search types", "text": "The software supports Location Search, Keyword Search, and Category Search, each with its own dedicated troubleshooting article."}
+    ],
+    "images": []
+  },
+  {
+    "article_id": "5000682629",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682629-can-i-get-a-backup-of-my-website-data-",
+    "title": "Can I Get A Backup Of My Website Data?",
+    "category": "Settings",
+    "folder": "Hosting & Backups",
+    "last_modified": "2026-09-02",
+    "body_sections": [
+      {"heading": "Introduction", "text": "Yes -- the company's servers back up all unique site data, including uploaded files and images, monthly and every morning. Databases are backed up every morning, and copies from the last 14 days are kept. Restoring from a server backup requires a developer on the company's staff."},
+      {"heading": "Downloading Your Own Backup", "text": "Creating your own backup is optional since full backups are already kept automatically. A full restoration needs two things: the uploaded files and your databases. Steps: 1. Log in to cPanel from the Admin area and click Backup (some plans don't include this item). 2. Under 'Download a Home Directory Backup,' click Home Directory to download all uploaded files. 3. Under 'Restore a Home Directory Backup,' restore if needed. 4. Under 'Download a MySQL Database Backup,' click each database name to download it. 5. Under 'Restore a MySQL Database Backup,' restore a database if needed. The 'Full Account Backup' option can't be downloaded on this hosting and returns an HTTP 401 error -- downloading the Home Directory and each database separately gives you everything needed."}
+    ],
+    "images": [
+      {"ref": "img-1", "caption": "cPanel screenshot showing the location of the Backup item."},
+      {"ref": "img-2", "caption": "Backup page with Home Directory and MySQL database download/restore sections."}
+    ]
+  },
+  {
+    "article_id": "5000568062",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+    "title": "Mandatory Fields For Member Imports",
+    "category": "My Members",
+    "folder": "Import Members",
+    "last_modified": "2026-08-11",
+    "body_sections": [
+      {"heading": "Introduction", "text": "Import problems can often be traced to a missing mandatory field."},
+      {"heading": "Name or Company", "text": "Field variables name, company -- provide either or both."},
+      {"heading": "Listing Type", "text": "Field variable listing_type -- Company shows the company name in search results; Individual shows the person's name (often used for medical or professional directories)."},
+      {"heading": "Country Code", "text": "Field variable country_code -- each listing needs a two-letter country code. Only this field is strictly required, but leaving out zip code and city prevents accurate geocoding."},
+      {"heading": "Profession Name", "text": "Field variable profession_name -- the top-level category for each member and the minimum needed for members to import and display correctly."},
+      {"heading": "Subscription & Billing Fields", "text": "Optional for standard imports, but required together when importing existing subscriptions. If importing subscription information, both subscription_start_date and billing_cycle must be included. subscription_start_date cannot be more than one billing cycle in the past or more than 10 years in the future. billing_cycle: the selected plan must have a price above 0 for that cycle."}
+    ],
+    "images": []
+  },
+  {
+    "article_id": "12000003210",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000003210-unsubscribing-from-the-newsletter",
+    "title": "Unsubscribing from the Newsletter",
+    "category": "Emails",
+    "folder": "Newsletters & Campaigns",
+    "last_modified": "2026-11-14",
+    "body_sections": [
+      {"heading": "Introduction", "text": "Every email sent through the platform must include an opt-out link. Clicking it sends the recipient to the website's /unsubscribe page. Once the recipient submits the unsubscribe form, they are added to the unsubscribed list and stop receiving website emails. A hashed parameter in the URL must match the recipient's address for the request to process."},
+      {"heading": "Unsubscribe List", "text": "Unsubscribed addresses appear in View Contacts: go to Emails, then View Contacts, then View Unsubscribed List from the Contact List Actions dropdown. Can be sorted newest or oldest first."},
+      {"heading": "Export Unsubscribe Contacts", "text": "Hover over Unsubscribe Actions and select the export option. Requires the Export Member Data add-on."},
+      {"heading": "Manually Unsubscribe / Resubscribe", "text": "Select 'Add to Unsubscribe List +', enter the address, and click add. This does not remove the address from mailing lists -- it is skipped when a campaign is sent. To resubscribe, go to View Unsubscribed List and delete the address."}
+    ],
+    "images": []
+  },
+  {
+    "article_id": "5000677699",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000677699-what-access-do-i-get-with-my-brilliant-directories-license-",
+    "title": "What Access Do I Get With My Brilliant Directories License?",
+    "category": "Settings",
+    "folder": "Account & Licensing",
+    "last_modified": "2026-10-09",
+    "body_sections": [
+      {"heading": "Introduction", "text": "Many prospective customers ask whether Brilliant Directories is SaaS or self-hosted. Although it is a managed SaaS product, owners get substantial access to their data, hosting environment, and customizable features, across four areas."},
+      {"heading": "1. Access to the Website Database", "text": "Every license includes full access to the website's database, which holds content, member information, custom widgets, design settings, and other site-specific data. Database access lets developers read data, create integrations, build APIs, and modify records."},
+      {"heading": "2. Access to the cPanel Account", "text": "Each website includes direct cPanel access: email account management, DNS Zone Editor (A, CNAME, MX, TXT, SPF records), subdomain creation, additional database users, website backups."},
+      {"heading": "3. Access to Website Widgets", "text": "Nearly all widget code is accessible. Administrators can enable 'Show Widgets' to inspect and edit widgets across the site. Most widgets support custom development with PHP, HTML, CSS, and JavaScript. A small portion of core software stays protected for stability and update compatibility."},
+      {"heading": "4. Lifetime Software Updates", "text": "Every active license includes ongoing software and security updates -- new features, improvements, bug fixes, and security patches released continuously without manual upgrades."}
+    ],
+    "images": []
+  },
+  {
+    "article_id": "12000019271",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000019271-how-to-connect-a-domain-to-a-brilliant-directories-website",
+    "title": "How to Connect a Domain to a Brilliant Directories Website",
+    "category": "Settings",
+    "folder": "Domains & SSL",
+    "last_modified": "2026-10-18",
+    "body_sections": [
+      {"heading": "Overview", "text": "Custom domains, subdomains, and free directoryup.com addresses are connected from Settings > Domain Manager. The wizard checks the address and shows pointing instructions before it changes the site's address. Has four stages: Choose An Address, Check It, Point Domain, and Switch Over."},
+      {"heading": "Before Starting", "text": "Have access to the domain's DNS provider and registrar. Record the current mail provider and keep its MX, SPF, DKIM, DMARC records. For Cloudflare, have permission to authorize the correct account and domain. Managed SSL requires an active Managed SSL add-on -- changing domains does not add it."},
+      {"heading": "1. Choose An Address", "text": "Go to Settings > Domain Manager > Domain and click 'Connect my domain name.' Pick one: a domain from a connected Cloudflare account, a domain name you own, or a free directoryup.com address."},
+      {"heading": "2. Check It", "text": "Enter the address without protocol or path. Root domains can be entered with or without www -- the wizard always connects the root as the www version. Click 'Check this address.'"},
+      {"heading": "3. Point Domain", "text": "Shows the current address target, the DNS provider, and a status for each record (Pointed / Not pointed yet). The www record is a CNAME pointing to the site's unique directoryup.com target. DNS doesn't allow a regular CNAME on the root, so the method depends on the detected DNS provider (Brilliant Directories nameservers, Cloudflare, GoDaddy, Namecheap, or other)."},
+      {"heading": "4. Switch Over", "text": "Review the Now/After addresses and statuses, then click 'Switch to this address' and confirm. 'Not pointed yet' means the new address won't load the site until its records are in place, and the old address stops working immediately once switched."},
+      {"heading": "After switching", "text": "Open the new address, check the SSL tab, check Emails > Sender Authentication, and test forms, login, and domain-restricted integrations."}
+    ],
+    "images": [
+      {"ref": "img-1", "caption": "Domain Manager page with Connect my domain name highlighted."},
+      {"ref": "img-2", "caption": "Point Domain stage showing the record table and DNS/Nameservers toggle."}
+    ]
+  },
+  {
+    "article_id": "12000007988",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000007988-what-happens-when-a-member-accepts-or-purchases-a-lead-",
+    "title": "What Happens When a Member Accepts or Purchases a Lead?",
+    "category": "Interactions",
+    "folder": "Lead Module FAQ",
+    "last_modified": "2026-10-25",
+    "body_sections": [
+      {"heading": "Body", "text": "When a website visitor submits a lead, members get a notification email with a preview of the inquiry; contact details stay hidden until the member accepts or purchases the lead, depending on lead settings. The email has an Accept Lead link that logs the member in automatically and opens the lead details page. For free leads, accepting reveals the email and phone number immediately; the admin is notified when a member accepts a lead. For paid leads, the member must purchase the lead from the Member Dashboard before seeing contact information; after successful payment, the contact info becomes available right away, and the admin is notified of the purchase too."}
+    ],
+    "images": [
+      {"ref": "img-1", "caption": "Lead notification email with the Accept Lead link."},
+      {"ref": "img-2", "caption": "Administrator's notice that a lead was accepted."},
+      {"ref": "img-3", "caption": "Administrator's notice that a lead purchase was completed."}
+    ]
+  },
+  {
+    "article_id": "12000011521",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000011521-managing-member-credit-cards",
+    "title": "Managing Member Credit Cards",
+    "category": "My Members",
+    "folder": "Member Billing",
+    "last_modified": "2026-11-02",
+    "body_sections": [
+      {"heading": "Intro", "text": "Explains four actions from the Admin area: check whether a member has a card on file, add a card, update a card, and delete a card. General access: My Members > Search Members > Actions > Payment History > CC Info button."},
+      {"heading": "Adding a Credit Card", "text": "Click Add Credit Card, enter the member's card information, click 'Save credit card & continue,' then Close Window."},
+      {"heading": "Card Type Information (Stripe Only)", "text": "Admins see a card type label: Legacy (non-3DS card, legacy object), Legacy (3DS) (3D Secure, legacy object), Payment Method (non-3DS, modern object, Stripe's preferred format), Payment Method (3DS Recurring) (supports recurring payments), Payment Method (3DS Manual) (requires manual authentication for each transaction -- member must authenticate every payment or use a different card)."},
+      {"heading": "Updating / Deleting a Card", "text": "Update: click Update, the current card appears at top with new fields below, Save, Close Window. Delete: click Clear, confirm 'Yes, clear credit card', Close Window."},
+      {"heading": "Customizing Form Text Labels", "text": "Settings > Text Labels; search for card form terms (add_credit_card_popup_title, cc_card_name, cc_card_number, cc_expiration_date, cc_security_code) and edit."},
+      {"heading": "AVS Billing Address Fields", "text": "By default, updating a card shows only owner name and card number. Enabling 'Use AVS Billing Address Fields' adds billing address fields to both the admin and Member Dashboard forms, and makes them mandatory on checkout pages."}
+    ],
+    "images": [
+      {"ref": "img-1", "caption": "CC Info button on the payment history page."},
+      {"ref": "img-2", "caption": "Form for entering a member's card details."},
+      {"ref": "img-3", "caption": "Table of Stripe card type labels."}
+    ]
+  }
+]
