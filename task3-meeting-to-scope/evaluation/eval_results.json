@@ -1,0 +1,244 @@
+{
+  "generated_at": "2026-12-10T12:56:34.338211+00:00",
+  "n_cases": 22,
+  "accuracy": 0.409,
+  "mean_latency_ms": 15.0,
+  "confusion_matrix": {
+    "existing_setting": {
+      "unclear": 11,
+      "existing_setting": 3
+    },
+    "partial_setting": {
+      "unclear": 2
+    },
+    "custom_build": {
+      "custom_build": 5
+    },
+    "unclear": {
+      "unclear": 1
+    }
+  },
+  "per_case": [
+    {
+      "id": "FEAS-01",
+      "source": "meridian-01",
+      "title": "Search relevance/typo tolerance",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 27.9
+    },
+    {
+      "id": "FEAS-02",
+      "source": "meridian-01",
+      "title": "Search visibility bug",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 13.5
+    },
+    {
+      "id": "FEAS-03",
+      "source": "meridian-01",
+      "title": "Custom domain",
+      "expected": "existing_setting",
+      "predicted": "existing_setting",
+      "correct": true,
+      "kb_confidence": 0.8736,
+      "latency_ms": 13.1
+    },
+    {
+      "id": "FEAS-04",
+      "source": "meridian-01",
+      "title": "SSL on custom domain",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 17.0
+    },
+    {
+      "id": "FEAS-05",
+      "source": "meridian-01",
+      "title": "Interac + Razorpay payment gateways",
+      "expected": "partial_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 17.5
+    },
+    {
+      "id": "FEAS-06",
+      "source": "meridian-01",
+      "title": "Member leaderboard / gamification",
+      "expected": "custom_build",
+      "predicted": "custom_build",
+      "correct": true,
+      "kb_confidence": 0.0,
+      "latency_ms": 18.1
+    },
+    {
+      "id": "FEAS-07",
+      "source": "meridian-01",
+      "title": "Bulk member import",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 15.1
+    },
+    {
+      "id": "FEAS-08",
+      "source": "meridian-01",
+      "title": "Native iOS/Android app",
+      "expected": "custom_build",
+      "predicted": "custom_build",
+      "correct": true,
+      "kb_confidence": 0.0,
+      "latency_ms": 12.8
+    },
+    {
+      "id": "FEAS-09",
+      "source": "meridian-02",
+      "title": "Simplified leaderboard widget",
+      "expected": "custom_build",
+      "predicted": "custom_build",
+      "correct": true,
+      "kb_confidence": 0.0,
+      "latency_ms": 13.6
+    },
+    {
+      "id": "FEAS-10",
+      "source": "meridian-02",
+      "title": "Per-listing email forwarding",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 12.6
+    },
+    {
+      "id": "FEAS-11",
+      "source": "meridian-02",
+      "title": "HTTPS on the live custom domain",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 28.9
+    },
+    {
+      "id": "FEAS-12",
+      "source": "northpeak-01",
+      "title": "Automated failed-payment handling + self-service card update",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 12.8
+    },
+    {
+      "id": "FEAS-13",
+      "source": "northpeak-01",
+      "title": "Published cancellation policy applied consistently",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 13.2
+    },
+    {
+      "id": "FEAS-14",
+      "source": "northpeak-01",
+      "title": "Verified Attorney badge with manual bar-license review",
+      "expected": "custom_build",
+      "predicted": "custom_build",
+      "correct": true,
+      "kb_confidence": 0.0,
+      "latency_ms": 12.9
+    },
+    {
+      "id": "FEAS-15",
+      "source": "northpeak-01",
+      "title": "Reliable newsletter unsubscribe",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 15.1
+    },
+    {
+      "id": "FEAS-16",
+      "source": "northpeak-01",
+      "title": "Automatic monthly data backup",
+      "expected": "partial_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 12.3
+    },
+    {
+      "id": "FEAS-17",
+      "source": "synthetic",
+      "title": "Completely out-of-platform ask",
+      "expected": "unclear",
+      "predicted": "unclear",
+      "correct": true,
+      "kb_confidence": 0.0,
+      "latency_ms": 12.0
+    },
+    {
+      "id": "FEAS-18",
+      "source": "synthetic",
+      "title": "Refund policy basics",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 12.3
+    },
+    {
+      "id": "FEAS-19",
+      "source": "synthetic",
+      "title": "Cancel a payment subscription",
+      "expected": "existing_setting",
+      "predicted": "existing_setting",
+      "correct": true,
+      "kb_confidence": 0.9602,
+      "latency_ms": 11.3
+    },
+    {
+      "id": "FEAS-20",
+      "source": "synthetic",
+      "title": "Custom AI-written lead-scoring model",
+      "expected": "custom_build",
+      "predicted": "custom_build",
+      "correct": true,
+      "kb_confidence": 0.0,
+      "latency_ms": 12.6
+    },
+    {
+      "id": "FEAS-21",
+      "source": "synthetic",
+      "title": "License/account access question",
+      "expected": "existing_setting",
+      "predicted": "unclear",
+      "correct": false,
+      "kb_confidence": 0.0,
+      "latency_ms": 14.2
+    },
+    {
+      "id": "FEAS-22",
+      "source": "synthetic",
+      "title": "Lead purchase/acceptance workflow",
+      "expected": "existing_setting",
+      "predicted": "existing_setting",
+      "correct": true,
+      "kb_confidence": 1.0,
+      "latency_ms": 11.1
+    }
+  ],
+  "note": "Measured against mock/no-API-key Feasibility Agent (deterministic question cleanup via _clean_question, no Claude reformulation) and a live Task 1 server. Set ANTHROPIC_API_KEY to also exercise _claude_reformulate_question's real question-reformulation path -- see DESIGN.md for the measured gap this closes on loose/vague client phrasing."
+}

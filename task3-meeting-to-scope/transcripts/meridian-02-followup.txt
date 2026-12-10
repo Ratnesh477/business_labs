@@ -1,0 +1,30 @@
+MEETING: Meridian Fitness Directory -- Follow-up Call
+DATE: 2026-11-16
+ATTENDEES: Priya Nathan (Founder, Meridian Fitness Directory), Owen (Solutions Consultant)
+
+[00:00]
+Owen: Thanks for making time, Priya. Since our last call and the draft scope I sent over, I understand a few things have changed on your end -- walk me through it.
+
+Priya: Yeah. First, good news: we talked to our board and we're dropping the native iOS and Android apps entirely, at least for this year. Not worth it right now. Please take that off the list completely, including as a future phase for this proposal -- if we revisit it, it'll be its own separate project later.
+
+Owen: Understood, I'll remove it entirely rather than carry it as a placeholder. What else?
+
+Priya: The leaderboard -- we've scaled that down a lot after thinking about it more. Instead of the full scoring system with points for response time, reviews, and photos, we just want a simple "Top Rated Gyms This Month" widget on the homepage, ranked purely by our existing star rating. No points system, no badges, nothing custom to compute beyond what we already show on a listing page.
+
+Owen: That's a much smaller lift than the original leaderboard. Good to know. Anything new, versus just smaller?
+
+Priya: One new thing -- we want each gym listing to have its own email forwarding address, like hello@sunsetyoga.meridianfitness.directory, that just forwards to the gym owner's real inbox. A couple of our bigger gym clients asked for that specifically so it looks more professional than a raw Gmail address.
+
+Owen: Got it, that's new. Is the search improvement, the custom domain, the payment gateways, and the member import all still wanted as originally discussed?
+
+Priya: Yes, all of that stays exactly as we discussed. Although -- one addition on the domain. We want to make sure once the custom domain is live, it's fully HTTPS with no browser warnings, since that came up when I was testing a competitor's site and it looked unprofessional with a warning.
+
+Owen: That's really an extension of the custom-domain item rather than a brand new one, but good to make explicit. Last thing -- any change to budget or timeline, given the mobile apps are out?
+
+Priya: Yes -- since the apps are gone, we can actually put more into the rest. Budget is now $6,000 and we can take 4 weeks instead of 2.
+
+Owen: That's much more realistic for this scope. I'll update the scope of work and proposal to reflect all of this -- apps removed, leaderboard simplified, email forwarding added, HTTPS made explicit, and the new budget and timeline -- and send it back to you.
+
+Priya: Sounds great, thank you.
+
+[END OF MEETING]

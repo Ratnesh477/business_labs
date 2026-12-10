@@ -1,0 +1,60 @@
+MEETING: Meridian Fitness Directory -- Discovery Call
+DATE: 2026-11-02
+ATTENDEES: Priya Nathan (Founder, Meridian Fitness Directory), Owen (Solutions Consultant)
+
+[00:00]
+Owen: Thanks for hopping on, Priya. Tell me a bit about where Meridian is today and what's prompting this project.
+
+Priya: Sure. We run a directory site for gyms and personal trainers across the Pacific Northwest -- think Yelp but just for fitness. We're on a standard directory platform right now. We've got about 10,000 member listings we're bringing over from our old spreadsheet-based system, and a handful of things that are bugging us enough that we want to fix them before our busy season in January.
+
+Owen: Let's go through them one at a time.
+
+Priya: Okay, first one -- our search is just bad. If someone types "yoga" they get nothing unless the listing has the exact word "yoga" in the title. We want it to be smarter, like it should catch "pilates" and "yoga" as related, or handle typos.
+
+Owen: Got it. Anything else on search?
+
+Priya: Yeah, sometimes a gym that's definitely active just doesn't show up at all when you search their city. That's been happening to a few of our paying members and they're annoyed.
+
+Owen: Noted. Next?
+
+Priya: We want our own domain -- meridianfitness.directory -- instead of the subdomain we're on now. And it needs to be secure, obviously, no "not secure" warnings.
+
+Owen: Sure, that's common. What about payments?
+
+Priya: Right now we only take Stripe, but a bunch of our gym owners in Canada want to pay with Interac, and one trainer specifically asked about Razorpay because she's based out of India part of the year. Can we add that?
+
+Owen: We can look into what's supported. What else?
+
+Priya: The big one -- and I know this might be a stretch -- we want a "member leaderboard." Basically gyms get points for things like responding fast to leads, getting 5-star reviews, posting fresh photos, and the top 10 each month get a badge and a boosted spot in search. It's kind of a gamification layer on top of the whole directory.
+
+Owen: That's a bigger feature. Any existing reference for how the scoring should work, or is that something we'd need to define together?
+
+Priya: We'd need to define it together, honestly. I have rough ideas but nothing locked in.
+
+Owen: Okay. What about the member import you mentioned?
+
+Priya: We have about 10,000 gyms and trainers in a giant spreadsheet -- name, city, category, email, phone, membership tier. We need that all imported in before launch.
+
+Owen: Do you know the required fields the platform expects for a bulk import, or should we check that?
+
+Priya: I genuinely don't know, that's your department.
+
+Owen: Fair enough, we'll verify. Anything else on your list?
+
+Priya: One more -- we'd love a native iOS and Android app eventually, so members can manage their listing from their phone instead of a browser.
+
+Owen: That's a substantial build on its own. What's driving the timeline and budget you have in mind for everything we just talked about?
+
+Priya: Honestly we were hoping all of it -- search, domain, payments, leaderboard, import, and the native apps -- could be done in about two weeks, and our budget is around $3,000.
+
+Owen: I want to be upfront with you now rather than let that assumption sit -- a native iOS and Android app alone is typically a multi-month, multi-thousand-dollar project on its own, separate from everything else on this list. I'd rather we scope this honestly than promise something we can't deliver, so let's treat the mobile app as a separate future phase and focus this scope on the rest. Does that work?
+
+Priya: Yeah, that's fair, I suspected the apps were the long pole. Let's scope the rest properly and revisit the apps later.
+
+Owen: Great, I'll put together a scope of work, a task estimate, and a proposal, and we'll go from there. One open question for you before I go: for the leaderboard, do you want it visible to the public, or just to gym owners internally?
+
+Priya: Public -- it's meant to be a bit of a competitive, visible thing.
+
+Owen: Perfect, that helps. I'll follow up with the written scope shortly.
+
+[END OF MEETING]

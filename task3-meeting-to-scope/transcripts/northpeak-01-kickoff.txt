@@ -1,0 +1,46 @@
+MEETING: Northpeak Legal Finders -- Discovery Call
+DATE: 2026-11-20
+ATTENDEES: Marcus Webb (Operations Director, Northpeak Legal Finders), Owen (Solutions Consultant)
+
+[00:00]
+Owen: Thanks for joining, Marcus. Give me the lay of the land for Northpeak.
+
+Marcus: We run an attorney directory -- people search by practice area and city, find a lawyer, and some of our premium-tier attorneys pay a monthly membership fee through the platform. We're on the same kind of directory platform as a lot of these sites. A few things we want cleaned up.
+
+Owen: Go ahead.
+
+Marcus: First, billing. Right now if an attorney's card expires or gets declined, somebody on my team has to manually chase them down by email. We want that automated -- have the system handle failed payments and let attorneys update their own card without calling us.
+
+Owen: Okay, that's a payments/account-management item. Next?
+
+Marcus: We also want a clear, published cancellation policy -- right now if someone cancels mid-month we're inconsistent about whether we charge a fee, and legal doesn't love that. We want a real policy configured so it's applied the same way every time.
+
+Owen: Understood. What else?
+
+Marcus: Bigger one -- we want a "Verified Attorney" badge. To get it, an attorney has to upload their bar license number, and someone on our side manually checks it against the state bar's public lookup before approving. Once approved, their listing gets a badge and we store the verification date and who approved it.
+
+Owen: That sounds like it needs a manual review step and a new field on the listing record, plus some kind of approval queue for your staff -- is that right?
+
+Marcus: Exactly. There's no way the state bar database is something your platform already understands, we know that part's custom.
+
+Owen: Agreed, that's a custom build. What else is on your list?
+
+Marcus: We send a monthly newsletter to attorneys about platform updates. We've had two attorneys complain they couldn't figure out how to get off the list, so we want unsubscribing to be obvious and to actually work reliably.
+
+Owen: Noted. Anything else?
+
+Marcus: Last one -- we want a backup of our site data every month, automatically, without one of us remembering to click a button. Right now someone has to remember to do it manually and twice this year we just forgot.
+
+Owen: So the backup capability itself plus the "automatically, on a schedule" part?
+
+Marcus: Right, both pieces.
+
+Owen: Understood. What's your timeline and budget thinking?
+
+Marcus: We'd like this live within 3 weeks, and we've budgeted $5,000 for it.
+
+Owen: That's workable for most of what you listed -- the verified-attorney workflow is the piece most likely to affect that timeline since it's the only fully custom build in the list, so I'll flag that clearly in the estimate rather than bundle it in as a quick item. I'll put together the scope, task estimate, and proposal and get it back to you this week.
+
+Marcus: Appreciate it.
+
+[END OF MEETING]
