@@ -63,3 +63,15 @@ documented classifier accuracy ceiling in Task 2's mock backend, and a documente
 mock-vs-real-reformulation accuracy gap in Task 3's Feasibility Agent -- all left in as
 honest findings rather than quietly tuned away, because "what breaks and what we'd fix
 next" is itself part of what this capstone is scored on.
+
+## One honest deviation: commit history
+
+The assignment asks for commits spread across the 4-day build. This was built with
+Claude in one continuous AI-assisted session, so the git history here is real (every
+commit is actual work, in the actual order it was built -- scaffold, then Task 1, then
+Task 2, then Task 3, then docs) but all timestamped the same day rather than spread
+across four, because backdating commits to fake a multi-day timeline would be
+dishonest. Before pushing this to your own GitHub repo, set your own identity
+(`git config user.name` / `user.email`) and, if you want the history to reflect your
+own working sessions, add further commits as you review, understand, and extend this
+code -- which the live-review requirement means you should do regardless.
