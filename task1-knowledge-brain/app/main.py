@@ -17,7 +17,9 @@ import logging
 import uuid
 from contextlib import asynccontextmanager
 
+from pathlib import Path
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import HTMLResponse
 
 from app.db import get_connection, init_db
 from app.models import (
@@ -70,6 +72,42 @@ app = FastAPI(
     version="1.0.0",
     lifespan=lifespan,
 )
+
+
+# ---------------------------------------------------------------------------
+# GET / (Simple Web UI) & GET /escalations
+# ---------------------------------------------------------------------------
+_STATIC_INDEX = Path(__file__).resolve().parent / "static" / "index.html"
+
+
+@app.get("/", response_class=HTMLResponse, include_in_schema=False)
+def ui_home() -> HTMLResponse:
+    return HTMLResponse(_STATIC_INDEX.read_text(encoding="utf-8"))
+
+
+@app.get("/escalations", response_model=list[EscalationOut])
+def list_escalations(status: str | None = None) -> list[EscalationOut]:
+    conn = get_connection()
+    try:
+        if status:
+            rows = conn.execute(
+                "SELECT * FROM escalations WHERE status = ? ORDER BY created_at DESC", (status,)
+            ).fetchall()
+        else:
+            rows = conn.execute("SELECT * FROM escalations ORDER BY created_at DESC").fetchall()
+        return [
+            EscalationOut(
+                escalation_id=r["escalation_id"],
+                question=r["question"],
+                status=r["status"],
+                expert_answer=r["expert_answer"],
+                created_at=r["created_at"],
+                resolved_at=r["resolved_at"],
+            )
+            for r in rows
+        ]
+    finally:
+        conn.close()
 
 
 # ---------------------------------------------------------------------------

@@ -15,6 +15,18 @@ Tasks 2 and 3 only ever call Task 1 through its documented HTTP API
 
 ## Running it
 
+**One-command run (full demo):**
+- Linux/macOS/Git Bash: `./run.sh`
+- Windows PowerShell: `.\run.ps1`
+
+**Simple Web UIs (all 3 tasks together on Windows PowerShell):**
+```powershell
+.\run_ui.ps1
+# Task 1 (Knowledge Brain):  http://127.0.0.1:8000
+# Task 2 (Inbox Agent):      http://127.0.0.1:3001
+# Task 3 (Meeting to Scope): http://127.0.0.1:8003
+```
+
 **Task 1** (start this first -- Tasks 2 and 3 call it):
 ```
 cd task1-knowledge-brain
@@ -26,14 +38,16 @@ cd task1-knowledge-brain
 cd task2-inbox-agent
 npm install
 npm run dev          # runs all 50 demo emails through classify -> draft -> review
-npm test              # 26 unit tests
-npm run eval           # writes evaluation/eval_results.json
+npm run ui           # starts the Inbox Agent web UI on http://127.0.0.1:3001
+npm test             # 26 unit tests
+npm run eval         # writes evaluation/eval_results.json
 ```
 
 **Task 3** (needs Task 1 running):
 ```
 cd task3-meeting-to-scope
 ./run.sh              # runs all 3 demo transcripts, writes DRAFT proposals to data/output/
+PYTHONPATH=. python3 ui.py   # starts the Proposal Workbench web UI on http://127.0.0.1:8003
 PYTHONPATH=. python3 -m pytest tests/ -q      # 36 unit tests
 PYTHONPATH=. python3 evaluation/run_eval.py    # feasibility-agent accuracy vs. live Task 1
 ```
